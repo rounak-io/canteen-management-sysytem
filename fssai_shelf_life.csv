@@ -1,0 +1,66 @@
+name,category,shelf_life_days,cost_price,selling_price,source_type
+Kalakand,Sweets,0,18.0,30.0,FSSAI table
+Rasgulla,Sweets,2,15.0,25.0,FSSAI table
+Ras Malai,Sweets,2,25.0,40.0,FSSAI table
+Rabri,Sweets,2,28.0,45.0,FSSAI table
+Cham Cham,Sweets,2,16.0,25.0,FSSAI table
+Milk Cake,Sweets,4,20.0,35.0,FSSAI table
+Mathura Peda,Sweets,4,18.0,30.0,FSSAI table
+Boondi Ladoo,Sweets,4,12.0,20.0,FSSAI table
+Besan Ladoo,Sweets,30,14.0,22.0,FSSAI table
+Karachi Halwa,Sweets,30,22.0,35.0,FSSAI table
+Gajak,Sweets,30,18.0,30.0,FSSAI table
+Chikki,Sweets,30,10.0,18.0,FSSAI table
+Kaju Katli,Sweets,7,30.0,50.0,Assumption
+Gulab Jamun,Sweets,3,14.0,22.0,Assumption
+Jalebi,Sweets,1,12.0,20.0,Assumption
+Mysore Pak,Sweets,15,18.0,30.0,Assumption
+Soan Papdi,Sweets,60,25.0,40.0,Assumption
+Motichoor Ladoo,Sweets,5,14.0,22.0,Assumption
+Sandesh,Sweets,1,16.0,26.0,Assumption
+Plain Peda,Sweets,5,16.0,28.0,Assumption
+Fresh Cow Milk 500ml,Dairy,2,28.0,33.0,Assumption
+Full Cream Milk 500ml,Dairy,2,32.0,37.0,Assumption
+Curd (Dahi) 200g,Dairy,4,18.0,25.0,Assumption
+Fresh Paneer 250g,Dairy,3,75.0,95.0,Assumption
+Salted Butter 100g,Dairy,45,48.0,56.0,Assumption
+Flavoured Chocolate Milk,Dairy,15,25.0,35.0,Assumption
+Masala Chaas 200ml,Dairy,3,10.0,15.0,Assumption
+Sweet Lassi 200ml,Dairy,3,18.0,25.0,Assumption
+Cheese Slices Pack,Dairy,60,90.0,120.0,Assumption
+Pure Desi Ghee 200ml,Dairy,180,140.0,185.0,Assumption
+Veg Samosa,Snacks,1,10.0,18.0,Assumption
+Paneer Patties,Snacks,1,18.0,30.0,Assumption
+Aloo Bonda,Snacks,1,8.0,15.0,Assumption
+Khasta Kachori,Snacks,2,12.0,20.0,Assumption
+Pav Bhaji Buns Pack,Snacks,3,22.0,35.0,Assumption
+Khaman Dhokla,Snacks,1,20.0,35.0,Assumption
+Crispy Veg Cutlet,Snacks,1,14.0,25.0,Assumption
+Veg Puff,Snacks,2,15.0,25.0,Assumption
+Masala Roasted Peanuts,Snacks,45,18.0,30.0,Assumption
+Sev Bhujia 150g,Snacks,60,25.0,40.0,Assumption
+Bread Pakora,Snacks,1,12.0,20.0,Assumption
+Masala Chai,Beverages,0,5.0,12.0,Assumption
+Filter Coffee,Beverages,0,8.0,18.0,Assumption
+Fresh Lime Soda,Beverages,0,12.0,25.0,Assumption
+Mango Lassi Bottle,Beverages,2,22.0,35.0,Assumption
+Cold Badam Milk,Beverages,3,25.0,40.0,Assumption
+Iced Lemon Tea,Beverages,1,15.0,30.0,Assumption
+Tender Coconut Water,Beverages,1,35.0,50.0,Assumption
+Packaged Apple Juice,Beverages,30,18.0,25.0,Assumption
+Special Veg Thali,Meals,0,65.0,110.0,Assumption
+Rajma Chawal Bowl,Meals,0,45.0,80.0,Assumption
+Chole Bhature (2 pcs),Meals,0,40.0,75.0,Assumption
+Paneer Butter Masala Meal,Meals,0,60.0,100.0,Assumption
+Dal Makhani Rice Combo,Meals,0,50.0,85.0,Assumption
+Idli Sambar (2 pcs),Meals,1,20.0,40.0,Assumption
+Banana Robusta (1 pc),Fruit,3,5.0,10.0,Assumption
+Shimla Apple (1 pc),Fruit,10,15.0,25.0,Assumption
+Fresh Mixed Fruit Bowl,Fruit,1,25.0,45.0,Assumption
+Fresh Watermelon Slice,Fruit,1,15.0,25.0,Assumption
+Veg Grilled Sandwich,Snacks,0,30.0,55.0,In-House Kitchen
+Pav Bhaji Special,Meals,0,50.0,85.0,In-House Kitchen
+Fresh Fruit Salad Bowl,Fruit,1,25.0,45.0,Farm Fresh Produce
+Cold Coffee with Ice Cream,Beverages,0,30.0,60.0,In-House Kitchen
+Fresh Paneer Tikka Wrap,Snacks,0,45.0,75.0,In-House Kitchen
+Fresh Kaju Peda,Sweets,4,120.0,180.0,Halwai Heritage Sweets
